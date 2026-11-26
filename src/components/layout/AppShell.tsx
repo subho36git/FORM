@@ -91,18 +91,13 @@ export const AppShell: React.FC = () => {
       <aside className="hidden md:flex flex-col w-64 border-r border-[var(--color-border)] bg-[var(--color-surface)] shrink-0">
         {/* Brand Header */}
         <div className="flex items-center justify-between h-16 px-6 border-b border-[var(--color-border)]">
-          <Link to="/" className="flex items-center gap-2.5 group">
-            <div className="w-8 h-8 rounded-lg bg-[var(--color-accent)] flex items-center justify-center text-white font-bold text-sm shadow-xs group-hover:opacity-90 transition-opacity">
+          <Link to="/" className="flex items-center gap-3 group">
+            <div className="w-8 h-8 rounded-lg bg-[var(--color-accent)] flex items-center justify-center text-white font-bold text-sm shadow-xs group-hover:opacity-90 transition-opacity shrink-0">
               <Flame className="w-4 h-4 fill-current" />
             </div>
-            <div>
-              <span className="font-extrabold tracking-wider text-base text-[var(--color-text-primary)]">
-                FORM
-              </span>
-              <span className="block text-[10px] uppercase tracking-widest text-[var(--color-text-muted)] font-semibold -mt-1">
-                Precision
-              </span>
-            </div>
+            <span className="font-editorial tracking-normal text-xl leading-none text-[var(--color-text-primary)]">
+              FORM
+            </span>
           </Link>
         </div>
 

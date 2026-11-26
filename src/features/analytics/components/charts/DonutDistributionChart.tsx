@@ -20,14 +20,14 @@ export interface DonutDistributionChartProps {
 }
 
 const DEFAULT_PALETTE = [
-  'var(--chart-primary)', // Primary Blue (#5680E9)
-  'var(--chart-secondary)', // Bright Cyan Blue (#5AB9EA)
-  'var(--chart-tertiary)', // Lavender (#8860D0)
-  'var(--chart-supporting)', // Sky Cyan (#84CEEB)
-  'var(--color-periwinkle)', // Periwinkle (#C1C8E4)
-  '#466ECC', // Deep Primary Blue
-  '#6FC9F0', // Vibrant Sky Cyan
-  '#9B78D8', // Light Lavender
+  'var(--chart-primary)', // Primary Vermilion
+  'var(--chart-secondary)', // Rose
+  'var(--chart-tertiary)', // Golden Yellow
+  'var(--chart-supporting)', // Soft Blush
+  'var(--chart-neutral)', // Warm Charcoal-Grey
+  '#B82E0B', // Deep Vermilion
+  '#BE415D', // Deep Rose
+  '#D99B16', // Warm Amber
 ]
 
 export const DonutDistributionChart: React.FC<DonutDistributionChartProps> = ({

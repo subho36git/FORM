@@ -2,109 +2,110 @@
 
 @layer base {
   :root {
-    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-serif: 'DM Serif Display', Georgia, 'Times New Roman', serif;
 
-    /* Light Theme Tokens — Clean & Energetic */
-    --color-bg: #F5F8FF;
-    --color-surface: #FFFFFF;
-    --color-surface-hover: #EDF3FC;
-    --color-surface-subtle: #EDF3FC;
-    --color-border: #DCE5F3;
-    --color-border-hover: #C1C8E4;
-    --color-border-subtle: #E8EEF8;
-    
-    --color-text-primary: #25324B;
-    --color-text-secondary: #64748B;
-    --color-text-muted: #8294AB;
+    /* Light Theme Tokens — Warm Cream & Editorial Vermilion */
+    --color-bg: #EBE9E1;
+    --color-surface: #F7F6F1;
+    --color-surface-hover: #E2DFD5;
+    --color-surface-subtle: #E6E3DA;
+    --color-border: #D6D2C7;
+    --color-border-hover: #BEB8AA;
+    --color-border-subtle: #E1DDD3;
 
-    /* Primary Accent (Primary Blue: #5680E9) */
-    --color-accent: #5680E9;
-    --color-accent-hover: #466ECC;
-    --color-accent-subtle: rgba(86, 128, 233, 0.10);
-    --color-accent-text: #375EC4;
+    --color-text-primary: #292B35;
+    --color-text-secondary: #545661;
+    --color-text-muted: #787A86;
 
-    /* Secondary Accent (Bright Cyan Blue: #5AB9EA) */
-    --color-accent-secondary: #5AB9EA;
-    --color-accent-secondary-hover: #44A7D8;
-    --color-accent-secondary-subtle: rgba(90, 185, 234, 0.12);
-    --color-accent-secondary-text: #1E86BA;
+    /* Primary Accent (Vermilion: #E43D12) */
+    --color-accent: #E43D12;
+    --color-accent-hover: #C9330D;
+    --color-accent-subtle: rgba(228, 61, 18, 0.10);
+    --color-accent-text: #B82E0B;
 
-    /* Brand Supporting Tokens */
-    --color-cyan: #84CEEB;
-    --color-cyan-subtle: rgba(132, 206, 235, 0.15);
-    --color-periwinkle: #C1C8E4;
-    --color-periwinkle-subtle: rgba(193, 200, 228, 0.20);
-    --color-lavender: #8860D0;
-    --color-lavender-surface: #F0EBFA;
-    --color-lavender-subtle: rgba(136, 96, 208, 0.12);
-    --color-lavender-text: #6941B3;
+    /* Secondary Accent (Rose: #D65370) */
+    --color-accent-secondary: #D65370;
+    --color-accent-secondary-hover: #BE415D;
+    --color-accent-secondary-subtle: rgba(214, 83, 112, 0.12);
+    --color-accent-secondary-text: #A8324D;
+
+    /* Brand Supporting Tokens (Golden Yellow & Soft Blush) */
+    --color-cyan: #EFB11D;
+    --color-cyan-subtle: rgba(239, 177, 29, 0.14);
+    --color-periwinkle: #FFA2B6;
+    --color-periwinkle-subtle: rgba(255, 162, 182, 0.18);
+    --color-lavender: #D65370;
+    --color-lavender-surface: #F7E8EC;
+    --color-lavender-subtle: rgba(214, 83, 112, 0.12);
+    --color-lavender-text: #A8324D;
 
     /* Status Tokens */
-    --color-success: #10B981;
-    --color-success-subtle: rgba(16, 185, 129, 0.10);
-    --color-danger: #EF4444;
-    --color-danger-subtle: rgba(239, 68, 68, 0.10);
-    --color-warning: #F59E0B;
-    --color-warning-subtle: rgba(245, 158, 11, 0.10);
+    --color-success: #2E7D5B;
+    --color-success-subtle: rgba(46, 125, 91, 0.10);
+    --color-danger: #D9381E;
+    --color-danger-subtle: rgba(217, 56, 30, 0.10);
+    --color-warning: #D99B16;
+    --color-warning-subtle: rgba(239, 177, 29, 0.14);
 
     /* Chart Colour System Tokens */
-    --chart-primary: #5680E9;
-    --chart-secondary: #5AB9EA;
-    --chart-tertiary: #8860D0;
-    --chart-supporting: #84CEEB;
-    --chart-neutral: #94A3B8;
+    --chart-primary: #E43D12;
+    --chart-secondary: #D65370;
+    --chart-tertiary: #EFB11D;
+    --chart-supporting: #FFA2B6;
+    --chart-neutral: #8B8D98;
   }
 
   .dark {
-    /* Dark Theme Tokens — Sophisticated Dark Navy */
-    --color-bg: #101827;
-    --color-surface: #172338;
-    --color-surface-hover: #1B2940;
-    --color-surface-subtle: #141F32;
-    --color-border: #2C3A52;
-    --color-border-hover: #3E5070;
-    --color-border-subtle: #212D42;
+    /* Dark Theme Tokens — Deep Charcoal & Warm Off-White */
+    --color-bg: #191A20;
+    --color-surface: #22242C;
+    --color-surface-hover: #2A2C36;
+    --color-surface-subtle: #1E2027;
+    --color-border: #343744;
+    --color-border-hover: #484B5C;
+    --color-border-subtle: #2B2D38;
 
-    --color-text-primary: #F0F4FF;
-    --color-text-secondary: #AAB8D0;
-    --color-text-muted: #7E91B2;
+    --color-text-primary: #EBE9E1;
+    --color-text-secondary: #B8B5AC;
+    --color-text-muted: #85837C;
 
-    /* Primary Accent (High Contrast Vibrant Blue: #84A7FF) */
-    --color-accent: #84A7FF;
-    --color-accent-hover: #A5BEFF;
-    --color-accent-subtle: rgba(132, 167, 255, 0.14);
-    --color-accent-text: #BFD4FF;
+    /* Primary Accent (Vermilion tuned for dark charcoal) */
+    --color-accent: #EE5228;
+    --color-accent-hover: #F26B46;
+    --color-accent-subtle: rgba(238, 82, 40, 0.15);
+    --color-accent-text: #FF8C6B;
 
-    /* Secondary Accent (Sky Cyan: #84CEEB) */
-    --color-accent-secondary: #84CEEB;
-    --color-accent-secondary-hover: #A0DDF4;
-    --color-accent-secondary-subtle: rgba(132, 206, 235, 0.14);
-    --color-accent-secondary-text: #B2E5F7;
+    /* Secondary Accent (Muted Rose) */
+    --color-accent-secondary: #E06B85;
+    --color-accent-secondary-hover: #EA859B;
+    --color-accent-secondary-subtle: rgba(224, 107, 133, 0.15);
+    --color-accent-secondary-text: #FFA2B6;
 
-    /* Brand Supporting Tokens */
-    --color-cyan: #84CEEB;
-    --color-cyan-subtle: rgba(132, 206, 235, 0.14);
-    --color-periwinkle: #C1C8E4;
-    --color-periwinkle-subtle: rgba(193, 200, 228, 0.14);
-    --color-lavender: #A784E8;
-    --color-lavender-surface: #352B4D;
-    --color-lavender-subtle: rgba(167, 132, 232, 0.16);
-    --color-lavender-text: #D2BEF7;
+    /* Brand Supporting Tokens (Restrained Golden & Soft Blush) */
+    --color-cyan: #F2BC38;
+    --color-cyan-subtle: rgba(242, 188, 56, 0.14);
+    --color-periwinkle: #FFA2B6;
+    --color-periwinkle-subtle: rgba(255, 162, 182, 0.14);
+    --color-lavender: #E06B85;
+    --color-lavender-surface: #35232A;
+    --color-lavender-subtle: rgba(224, 107, 133, 0.16);
+    --color-lavender-text: #FFA2B6;
 
     /* Status Tokens */
-    --color-success: #34D399;
-    --color-success-subtle: rgba(52, 211, 153, 0.14);
-    --color-danger: #F87171;
-    --color-danger-subtle: rgba(248, 113, 113, 0.14);
-    --color-warning: #FBBF24;
-    --color-warning-subtle: rgba(251, 191, 36, 0.14);
+    --color-success: #4AA87C;
+    --color-success-subtle: rgba(74, 168, 124, 0.15);
+    --color-danger: #F05D43;
+    --color-danger-subtle: rgba(240, 93, 67, 0.15);
+    --color-warning: #F2BC38;
+    --color-warning-subtle: rgba(242, 188, 56, 0.15);
 
     /* Chart Colour System Tokens */
-    --chart-primary: #84A7FF;
-    --chart-secondary: #84CEEB;
-    --chart-tertiary: #A784E8;
-    --chart-supporting: #5AB9EA;
-    --chart-neutral: #64748B;
+    --chart-primary: #EE5228;
+    --chart-secondary: #E06B85;
+    --chart-tertiary: #F2BC38;
+    --chart-supporting: #FFA2B6;
+    --chart-neutral: #787A86;
   }
 
   * {
@@ -119,6 +120,14 @@
     color: var(--color-text-primary);
     min-height: 100%;
     transition: background-color 0.2s ease, color 0.2s ease;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, .font-editorial {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: -0.015em;
   }
 
   #root {

@@ -44,14 +44,14 @@ const MUSCLE_GROUP_LABELS: Record<MuscleGroup, string> = {
 }
 
 const MUSCLE_PALETTE: Record<MuscleGroup, string> = {
-  chest: '#5680E9', // Primary Blue
-  back: '#5AB9EA', // Bright Cyan Blue
-  legs: '#8860D0', // Lavender
-  shoulders: '#84CEEB', // Sky Cyan
-  arms: '#C1C8E4', // Periwinkle
-  core: '#466ECC', // Deep Blue
-  full_body: '#9F7FE2', // Soft Lavender
-  other: '#94A3B8', // Slate / Muted
+  chest: '#E43D12', // Primary Vermilion
+  back: '#D65370', // Rose
+  legs: '#EFB11D', // Golden Yellow
+  shoulders: '#FFA2B6', // Soft Blush
+  arms: '#B82E0B', // Deep Vermilion
+  core: '#BE415D', // Deep Rose
+  full_body: '#D99B16', // Warm Amber
+  other: '#8B8D98', // Warm Charcoal-Grey
 }
 
 export const StrengthAnalyticsModule: React.FC = () => {

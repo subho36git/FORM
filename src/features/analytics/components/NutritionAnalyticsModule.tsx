@@ -43,10 +43,10 @@ const MEAL_CATEGORY_LABELS: Record<MealCategory, string> = {
 }
 
 const MEAL_CATEGORY_COLORS: Record<MealCategory, string> = {
-  breakfast: '#84CEEB', // Sky Cyan
-  lunch: '#5680E9', // Primary Blue
-  dinner: '#8860D0', // Lavender
-  snack: '#5AB9EA', // Bright Cyan Blue
+  breakfast: '#EFB11D', // Golden Yellow
+  lunch: '#E43D12', // Primary Vermilion
+  dinner: '#D65370', // Rose
+  snack: '#FFA2B6', // Soft Blush
 }
 
 export const NutritionAnalyticsModule: React.FC = () => {

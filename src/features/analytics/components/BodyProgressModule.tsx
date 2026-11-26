@@ -46,7 +46,7 @@ function getBmiCategory(bmi: number | null): BmiCategoryInfo {
     return { label: 'Unspecified', color: 'var(--color-text-muted)', badgeVariant: 'outline' }
   }
   if (bmi < 18.5) {
-    return { label: 'Underweight', color: '#3B82F6', badgeVariant: 'outline' }
+    return { label: 'Underweight', color: 'var(--chart-supporting)', badgeVariant: 'outline' }
   }
   if (bmi < 25.0) {
     return { label: 'Normal Weight', color: 'var(--color-accent)', badgeVariant: 'accent' }
