@@ -123,10 +123,16 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   // Email and password sign-up
   const signUp = async (email: string, password: string, displayName?: string) => {
     try {
+      const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+        ? import.meta.env.BASE_URL
+        : `${import.meta.env.BASE_URL}/`
+      const emailRedirectTo = `${window.location.origin}${baseUrl}`
+
       const { data, error } = await supabase.auth.signUp({
         email,
         password,
         options: {
+          emailRedirectTo,
           data: {
             display_name: displayName?.trim() || 'Athlete',
             full_name: displayName?.trim() || 'Athlete',
